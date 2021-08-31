@@ -1,6 +1,6 @@
 # Tabla de contenido
-* [Instalando paquetes de sprites]()
-* [Usando los sprites en el juego]()
+* [Instalando paquetes de sprites](https://github.com/DEV-MA/MAS_ES/wiki/Instalar-paquetes-de-sprites#instalando-paquetes-de-sprites)
+* [Usando los sprites en el juego](https://github.com/DEV-MA/MAS_ES/wiki/Instalar-paquetes-de-sprites#usando-los-sprites-en-el-juego)
 
 # Instalando paquetes de sprites
 
