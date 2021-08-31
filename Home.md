@@ -2,10 +2,10 @@
 
 La wiki actualmente contiene:
 
-* [Preguntas frecuentes]()
+* [Preguntas frecuentes](https://github.com/DEV-MA/MAS_ES/wiki/Preguntas-frecuentes)
 * [Regalos]()
 * [Juegos]()
-* [Instalación de paquetes de sprites]()
+* [Instalación de paquetes de sprites](https://github.com/DEV-MA/MAS_ES/wiki/Instalar-paquetes-de-sprites)
 
 Todas las páginas de esta wiki pueden ser editadas por cualquiera, siempre procurando mantener consistente la información y que no se repita.
 
