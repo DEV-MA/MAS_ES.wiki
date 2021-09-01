@@ -2,7 +2,7 @@
 
 **Tabla de contenido**
 
-[Installation](#installation)
+[Instalación](#instalación)
 * [Guía de instalación](#existe-algún-tipo-de-guía-para-instalar-el-mod)
 * [¿Qué necesito para jugar a Monika After Story?](#qué-necesito-para-jugar-a-monika-after-story)
 * [¿Dónde pongo los archivos de Monika After Story?](#dónde-pongo-los-archivos-de-monika-after-story)
