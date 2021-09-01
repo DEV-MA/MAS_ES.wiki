@@ -11,4 +11,4 @@ Todas las páginas de esta wiki pueden ser editadas por cualquiera, siempre proc
 
 ¡Gracias por interesarte en MAS!
 
-![ERRORES](https://user-images.githubusercontent.com/34464332/37690746-14d901de-2c7b-11e8-9d2b-b6ee4fa5d9be.png)
+
