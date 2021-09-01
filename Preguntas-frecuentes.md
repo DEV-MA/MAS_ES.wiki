@@ -169,9 +169,19 @@ Hay varios archivos de registro que pueden interesarte:
 
     3\. Para confirmar que estás en la carpeta correcta, escribe: `ls` (L minúscula) en tu Terminal y pulsa "return".  Deberían aparecer tres archivos: `spj.txt`, `pnm.txt`, y `mas_log.txt`.
 
-    4\. Ahora introduce un comando con el nombre apropiado del archivo de registro que estás buscando. **¡No sólo el nombre del archivo!** Por ejemplo, escribe `cat spj.txt` en tu Terminal y pulse "return". 
+    4\. Ahora introduce un comando con el nombre apropiado del archivo de registro que estás buscando. **¡No sólo el nombre del archivo!** Por ejemplo, escribe `cat spj.txt` en tu Terminal y pulsa "return". 
     • Opcionalmente, escribe `spj.txt | tail` para recibir las 10 entradas más recientes.
 
     5\. De este modo, puedes comprobar cualquiera de esos registros.
     
     6\. Cuando hayas terminado, puedes cerrar el Terminal como si fuera una ventana (mediante el botón rojo "X" situado en la parte superior izquierda de la ventana).
+
+[Inicio](#preguntas-frecuentes)
+
+### Instalando paquetes de sprites
+
+[Aquí](https://github.com/DEV-MA/MAS_ES/wiki/Instalar-paquetes-de-sprites#instalando-paquetes-de-sprites) está lo que buscas.
+
+[Inicio](#preguntas-frecuentes)
+
+# Actualizaciones
