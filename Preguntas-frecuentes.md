@@ -120,4 +120,43 @@ Bien, vamos a verificar algunas cosas:
 
 [Inicio](#preguntas-frecuentes)
 
+### Como ver los archivos de registro
 
+Hay varios archivos de registro que pueden interesarte:
+
+- `traceback.txt` - contiene tu último registro de fallos (si alguna vez tuviste uno).
+- `spj.txt` - un archivo de registro para los paquetes de sprites.
+- `pnm.txt` - un archivo de registro para las notas de piano.
+- `mas_log.txt` - un archivo de registro general.
+
+**Usuarios de Steam**
+1. Haz clic con el botón derecho del ratón sobre el juego *Doki Doki Literature Club* en tu biblioteca de Steam, y haz clic en la opción "Propiedades".
+2. Haz clic en la pestaña *Archivos locales* y luego en "Examinar archivos locales".
+3. Allí podrás encontrar el archivo `traceback.txt`. Si no buscas este, ve al siguiente paso.
+4. Encuentra los archivos de registro haciendo doble clic en la carpeta `log`.
+5. Allí encontrarás `spj.txt`, `pnm.txt` y `mas_log.txt`.
+
+**Usuarios que no usan Steam**
+1. Localiza la carpeta del directorio base de _Doki Doki Literature Club_ (o la carpeta desde la que inicias el juego).
+2. Allí podrás encontrar el archivo `traceback.txt`. Si no buscas este, ve al siguiente paso.
+3. Encuentra los archivos de registro haciendo doble clic en la carpeta `log`.
+4. Allí encontrarás `spj.txt`, `pnm.txt` y `mas_log.txt`.
+
+**Usuarios de Mac**
+
+- **Quiero encontrar** `traceback.txt`**.**
+   - **Si estas usando la versión global (para todas las plataformas):**
+
+      1\. Localiza la carpeta de _Doki Doki Literature Club_.
+
+      2\. Allí encontrarás el archivo `traceback.txt`.
+
+  - **Si estás usando la versión del juego para Mac:**
+
+      1\. Localiza la carpeta del paquete _DDLC_.
+
+      2\. Haz clic con el botón derecho del ratón sobre el paquete y pulsa "Abrir contenido del paquete".
+
+      3\. Ve a `Contents/Resources/autorun`.
+
+      4\. Allí encontrarás el archivo `traceback.txt`.
