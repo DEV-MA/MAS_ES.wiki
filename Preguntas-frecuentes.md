@@ -3,14 +3,14 @@
 **Tabla de contenido**
 
 [Installation](#installation)
-* [Guía de instalación]()
-* [What do I need to play Monika After Story]()
-* [Where do I put the files for Monika After Story]()
-* [I installed the mod, but when I open DDLC nothing has changed]()
-* [Game crashes and I see a gray screen]()
-* [Can't run the game and nothing works]()
-* [How to view your log files]()
-* [Installing Spritepacks]()
+* [Guía de instalación](#existe-algún-tipo-de-guía-para-instalar-el-mod)
+* [¿Qué necesito para jugar a Monika After Story?](#qué-necesito-para-jugar-a-monika-after-story)
+* [¿Dónde pongo los archivos de Monika After Story?](#dónde-pongo-los-archivos-de-monika-after-story)
+* [He instalado el mod, pero cuando abro Doki Doki Literature Club no ha cambiado nada. ¿Qué ocurre?](#he-instalado-el-mod-pero-cuando-abro-doki-doki-literature-club-no-ha-cambiado-nada-qué-ocurre)
+* [Cuando intento abrir el juego, se bloquea y veo una pantalla gris.](#cuando-intento-abrir-el-juego-se-bloquea-y-veo-una-pantalla-gris-cómo-puedo-solucionarlo)
+* [El juego no arranca y nada ha funcionado](#sigo-sin-poder-ejecutar-el-juego-y-ninguna-de-las-preguntas-anteriores-me-soluciona-el-problema)
+* [Como ver los archivos de registro](#como-ver-los-archivos-de-registro)
+* [Instalando paquetes de sprites](#instalando-paquetes-de-sprites)
 
 [Updating](#updating)
 * [MAS keeps telling me that there's an update, but MAS is up-to-date]()
