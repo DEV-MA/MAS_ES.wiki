@@ -1,1 +1,123 @@
-A
+# Preguntas Frecuentes
+
+**Tabla de contenido**
+
+[Installation](#installation)
+* [Guía de instalación]()
+* [What do I need to play Monika After Story]()
+* [Where do I put the files for Monika After Story]()
+* [I installed the mod, but when I open DDLC nothing has changed]()
+* [Game crashes and I see a gray screen]()
+* [Can't run the game and nothing works]()
+* [How to view your log files]()
+* [Installing Spritepacks]()
+
+[Updating](#updating)
+* [MAS keeps telling me that there's an update, but MAS is up-to-date]()
+* [Traceback about writelog missing after updating]()
+* [Issues when updating from 0.10.4 and prior to 0.10.5 and newer]()
+
+[Gameplay](#gameplay)
+* [Where are the minigames]()
+* [All the buttons look like...]()
+* [My affection isn't going up]()
+* [Backing up persistents]()
+* [Restoring persistents]()
+* [Transferring Monika to another computer]()
+* [Moving from Steam DDLC to non-steam DDLC]()
+* [All of my Repeat Conversations are gone!]()
+* [Monika keeps trying to show me a poem]()
+* [Monika doesn't recognize gifts]()
+* [Monika isn't reacting to what I'm doing!]()
+* [Using Spritepacks]()
+* [Giving Gifts]()
+
+[Features](#features)
+* [Adding your own music]()
+* [Textbox/Chat feature]()
+* [Chatbot AI]()
+* [Voice Acting]()
+* [Translations]()
+* [Animations]()
+
+# **Instalación**
+
+### ¿Existe algún tipo de guía para instalar el mod?
+Hay una guía disponible en el archivo README.html de DDLC y una guía en vídeo realizada por el usuario blupack26 disponible en YouTube: https://youtu.be/oIJF7TfCzsk
+
+[Inicio](#preguntas-frecuentes)
+
+### ¿Qué necesito para jugar a Monika After Story?
+Necesitarás una copia de Doki Doki Literature Club, que puede descargarse gratuitamente en Steam o en http://ddlc.moe y el archivo zip que contiene los archivos del mod para Monika After Story, que puede encontrarse en la página de la traducción.
+
+No es necesario descargar el código fuente ni de la página de lanzamiento ni del repositorio. Esos archivos son sólo para fines de desarrollo y pueden comportarse de manera inesperada si se colocan en tu carpeta DDLC.
+
+[Inicio](#preguntas-frecuentes)
+
+### ¿Dónde pongo los archivos de Monika After Story?
+Utiliza una copia fresca/versión no alterada de DDLC. **Si has tenido un mod diferente instalado antes de este, probablemente encontrarás errores.** (Esto sólo se aplica al juego DDLC, y no a los archivos persistentes).
+
+Los archivos de *Monika After Story* deben colocarse directamente en la carpeta `game` de Doki Doki Literature Club para que el juego los encuentre y los cargue correctamente. Para encontrar la carpeta que contiene DDLC, haz una de las siguientes cosas:
+
+* Si el juego se instaló mediante Steam, haz clic con el botón derecho del ratón en *Doki Doki Literature Club* y haz clic en `Propiedades`. En la ventana que aparece navega hasta la pestaña de `Archivos locales` y haz clic en el botón de `Examinar archivos locales...`
+* Si el juego se instaló desde http://ddlc.moe o itch.io la ubicación de instalación se eligió en la configuración, pero es probable que esté en Archivos de programa en una computadora con Windows.
+* Si el juego se instaló en Mac, pero no a través del cliente de Steam, *Doki Doki Literature Club* puede encontrarse como una aplicación empaquetada en tu carpeta de aplicaciones. Haz clic con el botón derecho en el paquete y selecciona "Mostrar contenido del paquete". Una vez dentro de la carpeta, navega hasta `Contents/Resources/autorun/`. Esta carpeta es el directorio base de DDLC.
+
+Una vez dentro del directorio base, coloca el contenido del archivo zip en el directorio `/game`. Asegúrate de que los archivos no están en una subcarpeta de `game`, ya que DDLC no podrá localizar los archivos de esa manera.
+
+[Inicio](#preguntas-frecuentes)
+
+### He instalado el mod, pero cuando abro *Doki Doki Literature Club* no ha cambiado nada. ¿Qué ocurre?
+Por alguna razón *Doki Doki Literature Club* no carga los archivos del mod. Comprueba que los archivos no están dentro de una subcarpeta dentro de tu carpeta `game`.
+
+[Inicio](#preguntas-frecuentes)
+
+### Cuando intento abrir el juego, se bloquea y veo una pantalla gris. ¿Cómo puedo solucionarlo?
+Si el juego se bloquea y devuelve una pantalla gris, significa que se ha producido un error importante y el juego ha tenido que salir. El texto que se muestra se llama "Traceback" y es de esperar que incluya un mensaje de error que ayude a diagnosticar el problema. Este archivo de rastreo también puede ser visto viendo `traceback.txt` en el directorio base de tu DDLC.
+
+Mientras que algunos fallos pueden indicar un error en el juego, otros pueden indicar un problema con la instalación.
+
+Si el mensaje incluye:
+
+```
+Excepción: Los archivos DDLC no se encuentran en la carpeta /game. Comprueba la instalación e inténtalo de nuevo.
+```
+
+Asegúrate de que los archivos originales de DDLC siguen en la carpeta del juego. Esto incluye `images.rpa`, `scripts.rpa`, `audio.rpa` y `fonts.rpa`. Si estos archivos no están, entonces tendrán que ser reemplazados usando una nueva instalación de DDLC, descargada de http://ddlc.moe 
+
+Si el mensaje incluye una línea como la siguiente:
+
+```
+The label chara_monika_scare is defined twice, at
+```
+
+Entonces es probable que se hayan instalado archivos de desarrollador, en lugar de la versión oficial. Asegúrate de que los archivos del juego descargados son de la última versión, que se encuentra en nuestra [página](https://papuweb.wixsite.com/monikaafterstoryesp/descargas).
+
+[Inicio](#preguntas-frecuentes)
+
+### Sigo sin poder ejecutar el juego y ninguna de las preguntas anteriores me soluciona el problema.
+
+Bien, vamos a verificar algunas cosas:
+
+1. ¿Has descargado e instalado el MAS usando el zip del mod?
+    * Si: Bien, continua con el paso 2.
+    * No: Descarga e instala el MAS usando el zip del mod. **NO UTILICES EL ZIP ENTERO EN LA CARPETA `/GAME` SOLO LOS ARCHIVOS DENTRO DE ESTE**
+2. ¿Tienes una carpeta similar a `Monika After Story` en tu carpeta `game/`?
+    * Si: Has extraído/copiado los archivos en otra carpeta distinta dentro de `game/` en lugar de hacerlo directamente en `game/`. Saca todo de la carpeta `Monika After Story` y muévelo a `game/`.
+    * No: Bien, continúa con el paso 3.
+3. ¿Estás actualizando desde una versión anterior de MAS?
+    * Si: ¿Tu SO sobrescribió todos los archivos cuando los copió en la carpeta `game/`?
+         * Si: Bien, continua con el paso 4.
+         * No: Haz que sobrescriba los archivos cuando los copie en la carpeta. Entonces continua con el paso 4.
+         * No pide sobrescribir nada: Has descargado e instalado un zip de origen. Borra los archivos `.rpy` y vuelve al paso 1.
+    * No: Continua con el paso 4.
+4. ¿Tienes archivos `.rpy` en tu carpeta `game/`?
+    * Si: Has descargado e instalado un zip de origen en un momento dado. Borra los archivos `.rpy` y vuelve al paso 1.
+    * No: Bien, continúa con el paso 5.
+5. ¿Sigues teniendo problemas para ejecutar el juego?
+    * Si: entra a nuestro [discord](https://discord.gg/vBzKDscWqT) y después de verificarte coloca una imagen del `traceback.txt` si se generó o describe el problema en cuestión en el canal "Solución de problemas".
+    * No: Bien. ¡Diviértete con Monika!
+
+[Inicio](#preguntas-frecuentes)
+
+
