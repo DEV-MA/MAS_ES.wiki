@@ -160,3 +160,18 @@ Hay varios archivos de registro que pueden interesarte:
       3\. Ve a `Contents/Resources/autorun`.
 
       4\. Allí encontrarás el archivo `traceback.txt`.
+
+- **Quiero encontrar r** `spj.txt`**,** `pnm.txt` **o** `mas_log.txt` **a través de Terminal.**
+
+    1\. Abre la aplicación "Terminal" (si pulsas simultáneamente Comand y Espacio se abre la "Búsqueda en Spotlight" que te permite simplemente escribir `Terminal`, seguido de pulsar "return" en tu teclado para abrir la aplicación).
+
+    2\. Escribe lo siguiente en tu Terminal: `cd .MonikaAfterStory/log/` y pulsa "return".
+
+    3\. Para confirmar que estás en la carpeta correcta, escribe: `ls` (L minúscula) en tu Terminal y pulsa "return".  Deberían aparecer tres archivos: `spj.txt`, `pnm.txt`, y `mas_log.txt`.
+
+    4\. Ahora introduce un comando con el nombre apropiado del archivo de registro que estás buscando. **¡No sólo el nombre del archivo!** Por ejemplo, escribe `cat spj.txt` en tu Terminal y pulse "return". 
+    • Opcionalmente, escribe `spj.txt | tail` para recibir las 10 entradas más recientes.
+
+    5\. De este modo, puedes comprobar cualquiera de esos registros.
+    
+    6\. Cuando hayas terminado, puedes cerrar el Terminal como si fuera una ventana (mediante el botón rojo "X" situado en la parte superior izquierda de la ventana).
