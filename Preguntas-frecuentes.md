@@ -17,7 +17,7 @@
 * [Traceback about writelog missing after updating]()
 * [Issues when updating from 0.10.4 and prior to 0.10.5 and newer]()
 
-[Gameplay](#gameplay)
+[Actualizando](#gameplay)
 * [Where are the minigames]()
 * [All the buttons look like...]()
 * [My affection isn't going up]()
@@ -184,4 +184,30 @@ Hay varios archivos de registro que pueden interesarte:
 
 [Inicio](#preguntas-frecuentes)
 
-# Actualizaciones
+# Actualizando
+
+### MAS sigue diciéndome que hay una actualización, pero cuando hago clic en "Actualizar ahora", dice que MAS está actualizado.
+
+Esto suele significar que has descargado e instalado una versión de desarrollo (es decir, el código fuente) en lugar del zip público. Los zips se encuentran en nuestra [página](https://papuweb.wixsite.com/monikaafterstoryesp/descargas).
+
+Para resolver esto:
+1. Borra los archivos `rpy` de tu directorio `game/`.
+2. Haz una de las siguientes cosas:
+    * Reemplaza el contenido de tu carpeta `update/` con el contenido de la carpeta `update/` del zip que acabas de descargar.
+    * **O**, borra la carpeta `update/` y copia todos los archivos del zip descargado en `game/`, sobrescribiendo los archivos existentes.
+3. Inicia el juego. Si sustituiste el contenido de `update/`, tendrás que hacer clic en "Actualizar ahora" para obtener la última versión.
+
+[Inicio](#preguntas-frecuentes)
+
+### Ejecuto MAS inestable desde el DDLC de steam y obtuve un traceback sobre la falta de `writelog` después de una actualización.
+
+Las carpetas de Steam suelen estar protegidas contra escritura y pueden interferir con el actualizador incorporado de RenPy. Esto da lugar a instalaciones incompletas aunque parezca que se han realizado con éxito. Si quieres usar versiones inestables, es mejor utilizar una versión de DDLC que no sea de steam. Recomendamos hacer una instalación fresca de DDLC + MAS específicamente para ejecutar MAS y tener otra instalación para otros mods (o usar Doki Doki Mod Manager para eso).
+
+**NO recomendamos usar el Doki Doki Mod Manager con MAS ya que se sabe que tiene problemas.**
+
+Si sigues teniendo problemas, checa [esto](#sigo-sin-poder-ejecutar-el-juego-y-ninguna-de-las-preguntas-anteriores-me-soluciona-el-problema).
+
+[Inicio](#preguntas-frecuentes)
+
+# Durante el juego
+
