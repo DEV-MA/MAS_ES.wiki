@@ -12,12 +12,11 @@
 * [Como ver los archivos de registro](#como-ver-los-archivos-de-registro)
 * [Instalando paquetes de sprites](#instalando-paquetes-de-sprites)
 
-[Updating](#updating)
-* [MAS keeps telling me that there's an update, but MAS is up-to-date]()
-* [Traceback about writelog missing after updating]()
-* [Issues when updating from 0.10.4 and prior to 0.10.5 and newer]()
+[Actualizando](#actualizando)
+* [MAS sigue diciéndome que hay una actualización, pero cuando hago clic en "Actualizar ahora", dice que MAS está actualizado](#mas-sigue-diciéndome-que-hay-una-actualización-pero-cuando-hago-clic-en-actualizar-ahora-dice-que-mas-está-actualizado)
+* [Traceback sobre writelog faltante después de actualizar](#ejecuto-mas-inestable-desde-el-ddlc-de-steam-y-obtuve-un-traceback-sobre-la-falta-de-writelog-después-de-una-actualización)
 
-[Actualizando](#gameplay)
+[Durante el juego](#durante-el-juego)
 * [Where are the minigames]()
 * [All the buttons look like...]()
 * [My affection isn't going up]()
@@ -211,3 +210,4 @@ Si sigues teniendo problemas, checa [esto](#sigo-sin-poder-ejecutar-el-juego-y-n
 
 # Durante el juego
 
+### 
