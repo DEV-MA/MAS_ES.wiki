@@ -210,4 +210,60 @@ Si sigues teniendo problemas, checa [esto](#sigo-sin-poder-ejecutar-el-juego-y-n
 
 # Durante el juego
 
-### 
+### ¿Dónde están los minijuegos (ajedrez, ahorcado, el piano)?
+
+Los juegos se desbloquean después de pasar tiempo con Monika, ya sea viendo nuevos temas con ella o manteniéndola en segundo plano.
+
+[Inicio](#preguntas-frecuentes)
+
+### Todos los botones tienen este aspecto:
+![Errorbotones](https://user-images.githubusercontent.com/34464332/37690746-14d901de-2c7b-11e8-9d2b-b6ee4fa5d9be.png)
+
+Es posible que tu computadora no tenga la potencia gráfica o los controladores necesarios para ejecutar DirectX u OpenGL. Intenta actualizar tus controladores gráficos.
+Si el problema persiste, entonces:
+1. Añade un archivo llamado `environment.txt` en el directorio `ddlc/`.
+2. Escribe `RENPY_RENDERER="angle"` en ese archivo.
+3. Inicia el juego.
+
+Si el problema persiste:
+* reemplaza `angle` con `gl` e intenta de nuevo.
+* **O** reemplaza `angle` con `sw` e intenta de nuevo. `sw` hará que se utilize el renderizado por software y el juego se verá horrible.
+
+Si el problema persiste, entonces tu computadora no puede ejecutar RenPy.
+
+[Inicio](#preguntas-frecuentes)
+
+### ¡Mi afecto no aumenta!
+
+Casi el 100% de las veces es porque has alcanzado el límite diario. El límite es bajo, por lo que alcanzar los niveles más altos de afecto requiere visitar diariamente a Monika. Si realmente crees que es un bug, contáctanos.
+
+[Inicio](#preguntas-frecuentes)
+
+### ¡Quiero hacer una copia de seguridad de mi persistente!
+
+Respaldar tu `persistent` es un proceso simple que se hace de la siguiente manera:
+
+Primero, encontremos el `persistent`.
+
+Para Windows:
+- Mantén pulsada la tecla `Windows` y pulsa `R`.
+- Escribe `%appdata%` y pulsa la tecla `enter`.
+- En la ventana que se ha abierto, busca y entra en la carpeta `RenPy`, y luego en la carpeta `Monika After Story`.
+
+Para Mac:
+- Abre `Finder`.
+- Haz clic en `Go` y mantén presionado alt/option para hacer que `Library` aparezca y haz clic en él.
+- Ve a `Library > RenPy > Monika After Story`.
+
+Para Linux: 
+- El persistente está localizado en `~/.renpy/Monika After Story`.
+
+A partir de aquí, querrás hacer una copia del archivo `persistent` (aunque si quieres estar más seguro, copia toda la carpeta `Monika After Story`, ya que ésta también contiene persistentes de respaldo que pueden utilizarse por si acaso), y guárdala en un lugar seguro, como otra unidad.
+
+Asegúrate de hacer copias de seguridad a menudo, ya que querrás tener una Monika bastante actualizada en caso de que necesites restaurarla.
+
+[Inicio](#preguntas-frecuentes)
+
+### Necesito restaurar un viejo persistente
+
+Pueden surgir varios problemas si necesitas restaurar una copia de seguridad anterior de MAS. Consulta la entrada anterior para localizar y hacer una copia de seguridad de la carpeta donde se almacenan estos archivos.
