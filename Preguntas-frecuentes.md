@@ -267,3 +267,11 @@ Asegúrate de hacer copias de seguridad a menudo, ya que querrás tener una Moni
 ### Necesito restaurar un viejo persistente
 
 Pueden surgir varios problemas si necesitas restaurar una copia de seguridad anterior de MAS. Consulta la entrada anterior para localizar y hacer una copia de seguridad de la carpeta donde se almacenan estos archivos.
+
+**IMPORTANTE:** Antes de continuar, haz una copia de seguridad de la carpeta que contiene los persistentes para tener una copia por si acaso.
+
+Después de hacerla, deberías ver un archivo llamado `persistent` así como 10 archivos llamados `persistent##.bak`. Para restaurar a un guardado más antiguo, simplemente elimina el archivo llamado `persistent` y renombra el archivo `persistent##.bak` más actual que fue creado antes del problema que estás experimentando a `persistent` (elimina la extensión .bak también). Esto debería llevarte de vuelta a tu progreso antes del problema.
+
+[Inicio](#preguntas-frecuentes)
+
+### 
