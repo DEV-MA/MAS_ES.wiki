@@ -13,4 +13,4 @@
 11. [Extra extra](https://github.com/DEV-MA/MAS_SUB_ExtraExtra/releases/tag/Ultima_versión)
 12. [Ambientes](https://github.com/DEV-MA/MAS_SUB_Ambientes/releases/tag/Ultima_versión)
 
-*Esta lista se ira actualizando conforme se traduzcan más mods, puedes sugerir una traducción en nuestro discord.*
+*Esta lista se ira actualizando conforme se traduzcan más submods, puedes sugerir una traducción en nuestro discord.*
