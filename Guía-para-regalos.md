@@ -13,7 +13,7 @@ Primero debemos conocer los diversos regalos disponibles en MAS
 
 | Nombre |  ID | Disponibilidad | Salta la restricción de afecto | Bueno | Condiciones extra| 
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| Café | *café* | Todo el año | Primera vez, luego solo en días especiales | Si |
+| Café | *cafe* | Todo el año | Primera vez, luego solo en días especiales | Si |
 | Peluche de quetzal | *peluchequetzal* | Todo el año | Solo se puede dar una vez | Si |
 | Anillo de promesa | *anillopromesa* | Al tener más de 400 de afecto | Si | Debes tener más de 400 de afecto para usarlo. |
 | Dulce | *dulce* | Solo en halloween | Las primeras tres veces | Si | **Perderás** afecto al usarlo más de 4 veces. |
