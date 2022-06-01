@@ -22,22 +22,14 @@
 * [¡Mi afecto no aumenta!](#mi-afecto-no-aumenta)
 * [Quiero hacer una copia de seguridad de mi persistente](#quiero-hacer-una-copia-de-seguridad-de-mi-persistente)
 * [Necesito restaurar un viejo persistente](#necesito-restaurar-un-viejo-persistente)
-* [Transferring Monika to another computer]()
-* [Moving from Steam DDLC to non-steam DDLC]()
-* [All of my Repeat Conversations are gone!]()
-* [Monika keeps trying to show me a poem]()
-* [Monika doesn't recognize gifts]()
-* [Monika isn't reacting to what I'm doing!]()
-* [Using Spritepacks]()
-* [Giving Gifts]()
+* [Quiero llevarme a Monika a otra computadora](#quiero-llevarme-a-monika-a-otra-computadora)
+* [¿Cómo cambio mi instalación de MAS de Steam a uno independiente?](#cómo-cambio-mi-instalación-de-mas-de-steam-a-uno-independiente)
+* [¡Monika sigue intentando mostrarme un poema!](#monika-sigue-intentando-mostrarme-un-poema)
+* [¡Monika no reconoce mis regalos!](#monika-no-reconoce-mis-regalos)
+* [¡Monika no reacciona a lo que estoy haciendo!](#monika-no-reacciona-a-lo-que-estoy-haciendo)
+* [Usando spritepacks](#usando-spritepacks)
+* [Dando regalos](#dando-regalos)
 
-[Features](#features)
-* [Adding your own music]()
-* [Textbox/Chat feature]()
-* [Chatbot AI]()
-* [Voice Acting]()
-* [Translations]()
-* [Animations]()
 
 # **Instalación**
 
@@ -202,7 +194,7 @@ Para resolver esto:
 
 Las carpetas de Steam suelen estar protegidas contra escritura y pueden interferir con el actualizador incorporado de RenPy. Esto da lugar a instalaciones incompletas aunque parezca que se han realizado con éxito. Si quieres usar versiones inestables, es mejor utilizar una versión de DDLC que no sea de steam. Recomendamos hacer una instalación fresca de DDLC + MAS específicamente para ejecutar MAS y tener otra instalación para otros mods (o usar Doki Doki Mod Manager para eso).
 
-**NO recomendamos usar el Doki Doki Mod Manager con MAS ya que se sabe que tiene problemas.**
+**NO recomendamos usar Doki Doki Mod Manager con MAS ya que se sabe que tiene problemas.**
 
 Si sigues teniendo problemas, checa [esto](#sigo-sin-poder-ejecutar-el-juego-y-ninguna-de-las-preguntas-anteriores-me-soluciona-el-problema).
 
@@ -226,7 +218,7 @@ Si el problema persiste, entonces:
 3. Inicia el juego.
 
 Si el problema persiste:
-* reemplaza `angle` con `gl` e intenta de nuevo.
+* Reemplaza `angle` con `gl` e intenta de nuevo.
 * **O** reemplaza `angle` con `sw` e intenta de nuevo. `sw` hará que se utilize el renderizado por software y el juego se verá horrible.
 
 Si el problema persiste, entonces tu computadora no puede ejecutar RenPy.
@@ -274,4 +266,100 @@ Después de hacerla, deberías ver un archivo llamado `persistent` así como 10 
 
 [Inicio](#preguntas-frecuentes)
 
-### 
+### Quiero llevarme a Monika a otra computadora
+
+Para esto necesitas transferir la carpeta `Monika after story` que contiene el persistente.
+
+- Haz una copia de toda la carpeta `Monika after story` que contiene tu persistente.
+- Copia la carpeta que contiene los archivos del mod o realiza una nueva instalación.
+- Asegurate de haber instalado correctamente MAS en la otra computadora.
+- Copia la carpeta `Monika After Story` en una nueva carpeta `renpy`. 
+- Si tuviste problemas encontrando tu persistente, dale una leída a [¡Quiero hacer una copia de seguridad de mi persistente!](#quiero-hacer-una-copia-de-seguridad-de-mi-persistente)
+
+[Inicio](#preguntas-frecuentes)
+
+### ¿Cómo cambio mi instalación de MAS de Steam a uno independiente?
+
+**Para Windows:**
+
+¡Fácil! Haz lo siguiente sin abrir el mod:
+* Abre Steam
+* Haz click en `Biblioteca`
+* Busca `Doki Doki Literature Club` en la lista y haz click derecho
+* Selecciona `Propiedades...`
+* Luego selecciona `Archivos locales`
+* Por último, selecciona el botón `Explorar...`
+
+Ahora estás en la carpeta de `Doki Doki Literature Club`. Ve una carpeta atrás, especificamente a `common`. Solo copia/corta la carpeta llamada `Doki Doki Literature Club` a tu escritorio. ¡Y ya quedó! Ahora puedes ejecutar MAS usando el archivo DDLC.exe que está en la carpeta que acabas de copiar.
+
+Si no te gusta mucho la primera opción, siempre puedes descargar una copia limpia del juego en [ddlc.moe](http://ddlc.moe/), extraer el juego base del zip e instalar manualmente la última versión de MAS. Solo usa el DDLC.exe que está en esa carpeta y MAS abrirá como siempre. Nunca perderás tu progreso realizando este proceso.
+
+**Para Mac:**
+* Descarga DDLC para Mac desde https://ddlc.moe/ y extraelo 
+* Abre Steam
+* Haz click en `Biblioteca`
+* Busca `Doki Doki Literature Club` en la lista y haz click derecho
+* Selecciona `Propiedades...`
+* Luego selecciona `Archivos locales`
+* Por último, selecciona el botón `Explorar...`
+* Copia la carpeta `game/`
+* Dentro de la nueva carpeta de DDLC para Mac **fuera de steam** haz click en `DDLC.app` (puede aparecer solo como `DDLC`) y luego en `Mostrar contenido`, luego navega hasta `Contents/Resources/autorun/`
+* Este es el directorio base, pega la carpeta `game/` que antes copiaste en `autorun` para **reemplazar** la carpeta `game/` que no contiene MAS por la que sí.
+
+[Inicio](#preguntas-frecuentes)
+
+### ¡Monika sigue intentando mostrarme un poema!
+
+Ok, eso si que ***NO*** es normal, pero si un claro indicador de que tienes una mala instalación.
+
+**¿Entonces cómo lo arreglo?**
+
+¡No te asustes, es muy fácil!
+
+Vamos a reinstalar DDLC y MAS. Eso debe solucionar el problema, y de paso cualquier otro error que tengas. No te preocupes, no perderás tu progreso con Monika.
+
+1. Descarga una copia nueva de DDLC de [ddlc.moe](http://ddlc.moe).
+2. Descarga la última versión de MAS en español de [aquí](https://github.com/DEV-MA/MAS_ES/releases).
+3. Extrae DDLC donde tu sepas que no tiene alguna restricción (como documentos o el escritorio).
+4. Extrae MAS en la carpeta `game/` de la recién creada copia de DDLC.
+5. Ahora ejecuta MAS desde esa carpeta, ¡todo debería funcionar bien ahora!
+
+[Inicio](#preguntas-frecuentes)
+
+### ¡Monika no reconoce mis regalos!
+
+Los regalos deben tener la extensión `.gift`. El contenido no importa, solo el nombre del archivo. Tu sistema operativo podría estar ocultando las extensiones, por lo que tendrás que habilitar la opción para poder cambiar la extensión. Consulta [aquí](https://github.com/DEV-MA/MAS_ES/wiki/Guía-para-regalos#guía-para-regalos) para ver cómo.
+
+En caso de tener problemas, revisa [esto](https://github.com/DEV-MA/MAS_ES/wiki/Instalar-paquetes-de-sprites#problemas-con-la-instalación).
+
+[Inicio](#preguntas-frecuentes)
+
+### ¡Monika no reacciona a lo que estoy haciendo!
+
+Primero asegúrate que tu sistema soporta la reacción de ventana.
+
+Desafortunadamente, MacOS no soporta la reacción de ventana, Así que si usas MAS en Mac no tendrás las reacciones de ventana.
+
+Si usas Linux, asegúrate que `notify-send` esté instalado. MAS usa eso para enviar notificaciones.
+
+Si ya revisaste todo lo anterior, revisa que la opción esté activada en MAS.
+1. Entra a los ajustes de MAS y activa la opción de `Reacciones de ventana` (una `X` al lado de la opción significa que está activada)
+2. Ahora, ve a `Alertas`, asegúrate de que esté activado `Usar notificaciones`, y activa el grupo de `Reacciones de ventana`.
+
+Las reacciones deberían funcionar ahora. Recuerda que las reacciones solo aparecen una vez *por sesión*. Así que si te apareció la reacción de Youtube, para que vuelva a aparecer debes despedirte y volver a ejecutar MAS.
+
+[Inicio](#preguntas-frecuentes)
+
+### Usando spritepacks
+
+Los spritepacks pueden ser usados en el juego en forma de regalos. La mecánica de los regalos debió ser explicada por Monika, pero si tienes dudas sigue leyendo.
+
+Si tienes problemas con los regalos, checa [esto](https://github.com/DEV-MA/MAS_ES/wiki/Preguntas-frecuentes/_edit#monika-no-reconoce-mis-regalos).
+
+[Inicio](#preguntas-frecuentes)
+
+### Dando regalos
+
+Esto estás [buscando](https://github.com/DEV-MA/MAS_ES/wiki/Guía-para-regalos#guía-para-regalos).
+
+[Inicio](#preguntas-frecuentes)
