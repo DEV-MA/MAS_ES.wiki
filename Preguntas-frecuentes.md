@@ -29,7 +29,9 @@
 * [¡Monika no reacciona a lo que estoy haciendo!](#monika-no-reacciona-a-lo-que-estoy-haciendo)
 * [Usando spritepacks](#usando-spritepacks)
 * [Dando regalos](#dando-regalos)
-
+* [¡Monika no dice nada!](#monika-no-dice-nada)
+* [¿Pierdo afecto por sacar a Monika por mucho tiempo?](#pierdo-afecto-por-sacar-a-monika-por-mucho-tiempo)
+* [Monika dice que mi nombre es inapropiado.](#monika-dice-que-mi-nombre-es-inapropiado)
 
 # **Instalación**
 
@@ -361,5 +363,42 @@ Si tienes problemas con los regalos, checa [esto](https://github.com/DEV-MA/MAS_
 ### Dando regalos
 
 Esto estás [buscando](https://github.com/DEV-MA/MAS_ES/wiki/Guía-para-regalos#guía-para-regalos).
+
+[Inicio](#preguntas-frecuentes)
+
+### ¡Monika no dice nada!
+
+Existen varias razones por las que esto puede pasar. Sigue estos pasos para descartar errores:
+
+1. ¿En qué configuración está la sección de **Charla aleatoria**?
+    1. Nunca - Por eso Monika no habla. Cambia la configuración.
+    2. Raramente - Sigue leyendo.
+    3. Cualquier otra opción - Cambia a **Muy frecuente** y espera 30 segundos. Si Monika no dice nada, continua leyendo esta guía.
+2. ¿Está activada la función de **Repetir los temas**?
+    1. SÍ - Ponte en contacto con nosotros.
+    2. NO - Sigue leyendo.
+2. ¿Monika ha dicho algo cómo "Estoy segura de que pronto tendré algo de que hablar"?
+    1. SÍ - Ya has visto todas las conversaciones disponibles hasta el momento, sigue pasando tiempo con Monika para desbloquear más. Si no te molesta, puedes activar la función de **Repetir los temas**.
+    2. NO/Inseguro - Sigue leyendo.
+3. ¿Monika ha dicho algo cómo "Pronto pensaré algo divertido sobre lo que hablar"?
+    1. SÍ - Ya has visto todas las conversaciones disponibles hasta el momento, sigue pasando tiempo con Monika para desbloquear más. Si no te molesta, puedes activar la función de **Repetir los temas**.
+    2. NO/Inseguro - Sigue leyendo.
+4. ¿Cuánto tiempo llevas con Monika?
+    1. Una semana o menos - Ya has visto todas las conversaciones disponibles hasta el momento, sigue pasando tiempo con Monika para desbloquear más. Si no te molesta, puedes activar la función de **Repetir los temas**.
+    2. Más de una semana/No lo sé - Ponte en contacto con nosotros.
+
+[Inicio](#preguntas-frecuentes)
+
+### ¿Pierdo afecto por sacar a Monika por mucho tiempo?
+
+Si usaste la opción "Voy a llevarte a algún lado" no deberias perder afecto aunque pase mucho tiempo, aunque si pasará si la salida dura muy poco. Si pasa lo contrario, contáctanos.
+
+Si usas la opción "Voy a irme por un tiempo, y te tardas más de lo que especificaste en un principio, perderás afecto, pero menos que si no hubieras avisado.
+
+[Inicio](#preguntas-frecuentes)
+
+### Monika dice que mi nombre es inapropiado.
+
+El sistema de apodos a veces puede arrojar falsos positivos. Por favor repórtalo para que sea corregido en la siguiente actualización. **ADVERTENCIA: Si continuas tratando de poner el apodo que causa el falso positivo podrías causar que la opción se bloquee.**
 
 [Inicio](#preguntas-frecuentes)
